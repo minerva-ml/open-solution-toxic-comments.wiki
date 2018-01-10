@@ -1,4 +1,4 @@
-# Neptune Cloud setup
+## Neptune Cloud setup
 [Neptune cloud](https://neptune.ml/ 'machine learning lab') is the easiest way to start experimenting. Environment is already prepared, hence you care only about experiments.
 1. clone this repo
 ```bash
