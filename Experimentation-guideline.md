@@ -1,5 +1,5 @@
 # Prerequisites
-1. Installation was performed successfully. Refer to the [Getting started with Neptune cloud](https://github.com/neptune-ml/kaggle-toxic-starter/wiki/Getting-started-with-the-Neptune-Cloud) (preferred) or [Local install](https://github.com/neptune-ml/kaggle-toxic-starter/wiki/Local-install).
+1. Installation was performed successfully. Refer to the [Getting started: Neptune Cloud](https://github.com/neptune-ml/kaggle-toxic-starter/wiki/Getting-started:-Neptune-Cloud) (preferred) or [Getting started: local instance](https://github.com/neptune-ml/kaggle-toxic-starter/wiki/Getting-started:-local-instance).
 2. You are logged in to neptune
 ```bash
 $ neptune login
