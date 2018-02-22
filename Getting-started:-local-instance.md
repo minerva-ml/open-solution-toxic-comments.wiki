@@ -37,7 +37,7 @@ $ pip3 install -r requirements.txt
 ```
 
 ### [Neptune](https://neptune.ml/ 'machine learning lab') setup
-- register on the [neptune site](https://neptune.ml/ 'machine learning lab') to receive $100 in GPU time.
+- register on the [neptune site](https://neptune.ml/ 'machine learning lab') to receive $5 in GPU time.
 - create neptune project
     * go to the [neptune](https://neptune.ml/ 'machine learning lab') site and log in
     * create new project named `toxic`. To do it follow the link `Projects` (top bar, left side), then click `New project` button. This action will generate project-key `TOX`, which is already listed in the `neptune_config.yaml`.
