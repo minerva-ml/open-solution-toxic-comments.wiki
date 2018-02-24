@@ -49,6 +49,9 @@ $ neptune login
 
 ### Create train and validation split
 - define paths in the neptune.yaml file 
+```yaml
+  data_dir: path/to/my/data/dir
+```
 - run train test splitting script
 ```bash
 neptune run -- train_valid_split
