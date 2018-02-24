@@ -47,4 +47,10 @@ log in to [neptune](https://neptune.ml/ 'machine learning lab') via command line
 $ neptune login
 ```
 
+### Create train and validation split
+- define paths in the neptune.yaml file 
+- run train test splitting script
+```bash
+neptune run -- train_valid_split
+```
 **At this point you are ready to go! :-)**
