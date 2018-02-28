@@ -12,7 +12,7 @@ $ source path/to/venv/toxic_venv/bin/activate
 # First experiment
 ## Neptune cloud
 ```bash
-$ neptune send experiment_manager.py --environment keras-2.0-gpu-py3 --worker gcp-gpu-medium --config neptune_config.yaml -- train_evaluate_predict_pipeline --pipeline_name glove_lstm
+$ neptune send --environment keras-2.0-gpu-py3 --worker gcp-gpu-medium --config neptune_config.yaml -- train_evaluate_predict_pipeline --pipeline_name glove_lstm
 ```
 Note that data is already in the cloud and `neptune_config.yaml` is already filled with appropriate directories.
 
@@ -21,9 +21,9 @@ Note that data is already in the cloud and `neptune_config.yaml` is already fill
 2. Run function that will perform train/validation split for you:
 ```bash
 $ cd path/to/toxic-starter
-$ python experiment_manager.py train_valid_split --validation_size 0.2
+$ python main.py train_valid_split
 ```
 3. Start experiment
 ```bash
-$ neptune run experiment_manager.py -- train_evaluate_predict_pipeline --pipeline_name glove_lstm
+$ neptune run -- train_evaluate_predict_pipeline --pipeline_name glove_lstm
 ```
