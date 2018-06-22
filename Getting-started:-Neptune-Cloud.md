@@ -4,7 +4,7 @@
 ```bash
 $ git clone https://github.com/neptune-ml/kaggle-toxic-starter.git
 ```
-2. register on the [neptune site](https://neptune.ml/ 'machine learning lab') to receive $100 in GPU time.
+2. register on the [neptune.ml](https://neptune.ml)
 3. install neptune-cli
 ```bash
 $ pip3 install neptune-cli
